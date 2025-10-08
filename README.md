@@ -6,7 +6,7 @@ The tests cover **CRUD operations** (Create, Read, Update, Delete) across multip
 All cases were designed to ensure **data integrity, response accuracy, and robust API performance**.
 
 <p align="center">
-  <img width="400" alt="Swagger Pet Store Banner" src="https://github.com/user-attachments/assets/e6d02ea9-889f-4653-8c53-7f6d5d5870c7" />
+  <img width="800" alt="Swagger Pet Store Banner" src="https://github.com/user-attachments/assets/e9e06162-611c-486b-a623-e97d487baaef" />
 </p>
 
 ---
@@ -17,10 +17,10 @@ All cases were designed to ensure **data integrity, response accuracy, and robus
   <table>
     <tr>
       <td align="center">
-        <img width="250" alt="API Collection" src="https://github.com/user-attachments/assets/b98fb027-5fd7-407b-81d5-3931470d12ce" />
+        <img width="400" alt="API Collection" src="https://github.com/user-attachments/assets/cd351a0e-e091-48de-8535-82ab18bea348" />
       </td>
       <td align="center">
-        <img width="250" alt="Response Example" src="https://github.com/user-attachments/assets/cb65832d-dba3-4926-a867-69b4bf134f16" />
+        <img width="400" alt="Response Example" src="https://github.com/user-attachments/assets/4a0a2baa-a3fc-466f-82d7-33bd9c8a5878" />
       </td>
     </tr>
   </table>
